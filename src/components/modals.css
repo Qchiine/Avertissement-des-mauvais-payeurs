@@ -1,0 +1,291 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(10, 10, 10, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 25px 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  width: 90%;
+  max-width: 550px;
+  text-align: center;
+}
+
+.modal-content h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1c1c1c;
+}
+
+.modal-content p {
+  margin: 10px 0;
+  font-size: 15px;
+  color: #444;
+  line-height: 1.5;
+}
+
+.modal-actions {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-confirm,
+.btn-cancel {
+  padding: 8px 18px;
+  border-radius: 5px;
+  border: 1px solid #c5c5c5;
+  background-color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-confirm:hover,
+.btn-cancel:hover {
+  background-color: #f7f7f7;
+  border-color: #a0a0a0;
+}
+
+.btn-confirm:disabled,
+.btn-cancel:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: #f0f0f0;
+}
+
+/* Styles pour SendModeSelector */
+.send-mode-selector-container {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.send-mode-btn {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #dee2e6;
+  background-color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.send-mode-btn:hover {
+  background-color: #f8f9fa;
+  border-color: #ced4da;
+  transform: translateY(-2px);
+}
+
+.send-mode-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.message-editor {
+  padding: 20px;
+}
+
+.message-editor h3 {
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+.message-editor-container {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.message-editor-toolbar {
+  margin-bottom: 15px;
+}
+
+.message-editor-variables {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.message-editor-variable-btn {
+  background: #e9ecef;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.message-editor-variable-btn:hover {
+  background: #dee2e6;
+}
+
+.message-editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.message-preview-content {
+  white-space: pre-line;
+}
+
+.message-editor-header h4 {
+  margin: 0;
+  color: #333;
+}
+
+.message-editor-options {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.message-editor-options input[type="checkbox"] {
+  margin-right: 5px;
+}
+
+.message-editor-options label {
+  cursor: pointer;
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.message-editor-textarea {
+  width: 100%;
+  min-height: 200px;
+  padding: 12px;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.message-editor-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.message-editor-save-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.message-editor-save-btn:hover {
+  background: #0056b3;
+}
+
+.send-mode-selector {
+  padding: 20px;
+}
+
+.send-mode-selector h3 {
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+.send-mode-selector-container {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.send-mode-btn {
+  flex: 1;
+  min-width: 150px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.2s;
+  background: #f8f9fa;
+  color: #333;
+}
+
+.send-mode-btn:hover {
+  background: #e9ecef;
+}
+
+.send-mode-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.send-warning {
+  padding: 20px;
+}
+
+.send-warning h3 {
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+.send-warning-content {
+  padding: 20px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.send-warning-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.send-warning-cancel-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.send-warning-cancel-btn:hover {
+  background: #c82333;
+}
+
+.send-warning-confirm-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.send-warning-confirm-btn:hover {
+  background: #218838;
+}
